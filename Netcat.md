@@ -3,7 +3,9 @@
 Netcat is an incredibly useful tool in forensics because it allows the user to create and use just about any type of coonection they might need to do full debugging and investigative analysis. This can be leveraged to many types of uses included but not limited to:
 
 +TCP/UDP connections in and outbound over any port
+
 +Tranfer files
+
 +Port listening and scanning
 
 We use this for these exact uses in our analysis thus far to enable us to pull information off the victim computer without losing volitile data by installing and running tools directly on the victim system. The simple commands we have used run like this:
